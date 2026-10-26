@@ -18,23 +18,23 @@ Compte ouvert en 2012, puis quatorze ans de contributions surtout privées. Depu
 
 ### Projets à ouvrir en premier
 
-| Projet | Objet | ★ |
-|---|---|--:|
-| [green-claude](https://github.com/Institut-du-Numerique-Responsable/green-claude) | Skill éco-responsable pour Claude Code : audit RGESN, GR491, Green Software Foundation | 83 |
-| [green-codex](https://github.com/Institut-du-Numerique-Responsable/green-codex) | Skill pour appliquer les règles de numérique responsable dans Codex | 11 |
-| [green-vibe](https://github.com/Institut-du-Numerique-Responsable/green-vibe) | Plugins d'agent numérique responsable pour Mistral Vibe | 5 |
-| [skill-nr](https://github.com/Institut-du-Numerique-Responsable/skill-nr) | Règles d'écoconception pour 11 assistants IA de code, 13 langues | 8 |
-| [nr-analysis-cli](https://github.com/Institut-du-Numerique-Responsable/nr-analysis-cli) | CLI d'audit RGESN : écoconception et accessibilité d'une page web | 4 |
-| [eval_impact_ia](https://github.com/Institut-du-Numerique-Responsable/eval_impact_ia) | Calculateur d'impact environnemental de l'IA générative | 2 |
-| [clausier_nr_v2](https://github.com/Institut-du-Numerique-Responsable/clausier_nr_v2) | Clausier numérique responsable INR × FTCC : 102 clauses types pour les contrats | 2 |
-| [CO2_RAPL](https://github.com/Institut-du-Numerique-Responsable/CO2_RAPL) | Empreinte carbone d'un serveur Linux via RAPL, sans instrumentation matérielle | 1 |
-| [myimpact](https://github.com/Institut-du-Numerique-Responsable/myimpact) | Calculatrice grand public d'impacts numériques individuels | 1 |
-| [simulateur-reparer-remplacer](https://github.com/gridboy/simulateur-reparer-remplacer) | Réparer ou remplacer ? Gain carbone et gain financier selon la durée de vie d'un équipement | 0 |
-| [bw_camera](https://github.com/Institut-du-Numerique-Responsable/bw_camera) | Caméra virtuelle N&B V4L2 : moins de bande passante en visio | 0 |
-| [MOOC-Numerique-Responsable](https://github.com/gridboy/MOOC-Numerique-Responsable) | MOOCs et supports de cours libres sur le numérique responsable | 4 |
-| [skull_3D](https://github.com/gridboy/skull_3D) | Rendu OpenGL d’un scanner CTHead : os, tissus, transparence, coupes et éclaté 3D | 0 |
-| [Wing_3D](https://github.com/gridboy/Wing_3D) | Modélisation 3D, maillages et transformations géométriques | 0 |
-| [awesome-green-software](https://github.com/Green-Software-Foundation/awesome-green-software) | Liste de référence du green software, Green Software Foundation | 700 |
+| Projet | Objet |
+|---|---|
+| [green-claude](https://github.com/Institut-du-Numerique-Responsable/green-claude) | Skill éco-responsable pour Claude Code : audit RGESN, GR491, Green Software Foundation |
+| [green-codex](https://github.com/Institut-du-Numerique-Responsable/green-codex) | Skill pour appliquer les règles de numérique responsable dans Codex |
+| [green-vibe](https://github.com/Institut-du-Numerique-Responsable/green-vibe) | Plugins d'agent numérique responsable pour Mistral Vibe |
+| [skill-nr](https://github.com/Institut-du-Numerique-Responsable/skill-nr) | Règles d'écoconception pour 11 assistants IA de code, 13 langues |
+| [nr-analysis-cli](https://github.com/Institut-du-Numerique-Responsable/nr-analysis-cli) | CLI d'audit RGESN : écoconception et accessibilité d'une page web |
+| [eval_impact_ia](https://github.com/Institut-du-Numerique-Responsable/eval_impact_ia) | Calculateur d'impact environnemental de l'IA générative |
+| [clausier_nr_v2](https://github.com/Institut-du-Numerique-Responsable/clausier_nr_v2) | Clausier numérique responsable INR × FTCC : 102 clauses types pour les contrats |
+| [CO2_RAPL](https://github.com/Institut-du-Numerique-Responsable/CO2_RAPL) | Empreinte carbone d'un serveur Linux via RAPL, sans instrumentation matérielle |
+| [myimpact](https://github.com/Institut-du-Numerique-Responsable/myimpact) | Calculatrice grand public d'impacts numériques individuels |
+| [simulateur-reparer-remplacer](https://github.com/gridboy/simulateur-reparer-remplacer) | Réparer ou remplacer ? Gain carbone et gain financier selon la durée de vie d'un équipement |
+| [bw_camera](https://github.com/Institut-du-Numerique-Responsable/bw_camera) | Caméra virtuelle N&B V4L2 : moins de bande passante en visio |
+| [MOOC-Numerique-Responsable](https://github.com/gridboy/MOOC-Numerique-Responsable) | MOOCs et supports de cours libres sur le numérique responsable |
+| [skull_3D](https://github.com/gridboy/skull_3D) | Rendu OpenGL d’un scanner CTHead : os, tissus, transparence, coupes et éclaté 3D |
+| [Wing_3D](https://github.com/gridboy/Wing_3D) | Modélisation 3D, maillages et transformations géométriques |
+| [awesome-green-software](https://github.com/Green-Software-Foundation/awesome-green-software) | Liste de référence du green software, Green Software Foundation |
 
 <details>
 <summary><b>Les 36 dépôts INR auxquels je contribue</b></summary>
