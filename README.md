@@ -12,18 +12,21 @@ Compte ouvert en 2012, puis quatorze ans de contributions surtout privées. Depu
 
 **Référentiels et conformité.** Je transforme RGESN, GR491, Opquast et RGAA en outils utilisables. [GPC-ONR](https://github.com/Institut-du-Numerique-Responsable/GPC-ONR) aide à prioriser les actions de numérique responsable ; [BP-AIR](https://github.com/Institut-du-Numerique-Responsable/BP-AIR) traduit ces principes en fiches pour les architectures informatiques ; les CLI et les générateurs rendent les référentiels plus faciles à appliquer dans les projets.
 
-**Mesure d'impact.** Je participe à [WeNR](https://github.com/Institut-du-Numerique-Responsable/wenr-site), [myimpact](https://github.com/Institut-du-Numerique-Responsable/myimpact), la [dataviz Digital Cleanup Day](https://github.com/Institut-du-Numerique-Responsable/dataviz-digital-cleanup), [CO2_RAPL](https://github.com/Institut-du-Numerique-Responsable/CO2_RAPL) et [nr-analysis-cli](https://github.com/Institut-du-Numerique-Responsable/nr-analysis-cli). Ces projets servent à mesurer les usages, l’énergie et les impacts, puis à transformer les résultats en pistes d’action. Avec [simulateur-reparer-remplacer](https://github.com/gridboy/simulateur-reparer-remplacer), je chiffre en euros et en kgCO₂e le choix entre réparer et remplacer un écran, un ordinateur ou un smartphone.
+**Mesure d'impact.** Je participe à [WeNR](https://github.com/Institut-du-Numerique-Responsable/wenr-site), [myimpact](https://github.com/Institut-du-Numerique-Responsable/myimpact), la [dataviz Digital Cleanup Day](https://github.com/Institut-du-Numerique-Responsable/dataviz-digital-cleanup), [CO2_RAPL](https://github.com/Institut-du-Numerique-Responsable/CO2_RAPL), [nr-analysis-cli](https://github.com/Institut-du-Numerique-Responsable/nr-analysis-cli) et [eval_impact_ia](https://github.com/Institut-du-Numerique-Responsable/eval_impact_ia). Ces projets servent à mesurer les usages, l’énergie et les impacts, puis à transformer les résultats en pistes d’action. Avec [simulateur-reparer-remplacer](https://github.com/gridboy/simulateur-reparer-remplacer), je chiffre en euros et en kgCO₂e le choix entre réparer et remplacer un écran, un ordinateur ou un smartphone.
 
-**IA sobre.** Avec [green-claude](https://github.com/Institut-du-Numerique-Responsable/green-claude), [green-codex](https://github.com/Institut-du-Numerique-Responsable/green-codex) et [skill-nr](https://github.com/Institut-du-Numerique-Responsable/skill-nr), je porte les règles d'écoconception et de responsabilité dans les assistants de code. Le travail couvre 11 assistants et 13 langues.
+**IA sobre.** Avec [green-claude](https://github.com/Institut-du-Numerique-Responsable/green-claude), [green-codex](https://github.com/Institut-du-Numerique-Responsable/green-codex), [green-vibe](https://github.com/Institut-du-Numerique-Responsable/green-vibe) et [skill-nr](https://github.com/Institut-du-Numerique-Responsable/skill-nr), je porte les règles d'écoconception et de responsabilité dans les assistants de code. Le travail couvre 11 assistants et 13 langues.
 
 ### Projets à ouvrir en premier
 
 | Projet | Objet | ★ |
 |---|---|--:|
-| [green-claude](https://github.com/Institut-du-Numerique-Responsable/green-claude) | Skill éco-responsable pour Claude Code : audit RGESN, GR491, Green Software Foundation | 42 |
-| [green-codex](https://github.com/Institut-du-Numerique-Responsable/green-codex) | Skill pour appliquer les règles de numérique responsable dans Codex | 6 |
-| [skill-nr](https://github.com/Institut-du-Numerique-Responsable/skill-nr) | Règles d'écoconception pour 11 assistants IA de code, 13 langues | 2 |
-| [nr-analysis-cli](https://github.com/Institut-du-Numerique-Responsable/nr-analysis-cli) | CLI d'audit RGESN : écoconception et accessibilité d'une page web | 1 |
+| [green-claude](https://github.com/Institut-du-Numerique-Responsable/green-claude) | Skill éco-responsable pour Claude Code : audit RGESN, GR491, Green Software Foundation | 83 |
+| [green-codex](https://github.com/Institut-du-Numerique-Responsable/green-codex) | Skill pour appliquer les règles de numérique responsable dans Codex | 11 |
+| [green-vibe](https://github.com/Institut-du-Numerique-Responsable/green-vibe) | Plugins d'agent numérique responsable pour Mistral Vibe | 5 |
+| [skill-nr](https://github.com/Institut-du-Numerique-Responsable/skill-nr) | Règles d'écoconception pour 11 assistants IA de code, 13 langues | 8 |
+| [nr-analysis-cli](https://github.com/Institut-du-Numerique-Responsable/nr-analysis-cli) | CLI d'audit RGESN : écoconception et accessibilité d'une page web | 4 |
+| [eval_impact_ia](https://github.com/Institut-du-Numerique-Responsable/eval_impact_ia) | Calculateur d'impact environnemental de l'IA générative | 2 |
+| [clausier_nr_v2](https://github.com/Institut-du-Numerique-Responsable/clausier_nr_v2) | Clausier numérique responsable INR × FTCC : 102 clauses types pour les contrats | 2 |
 | [CO2_RAPL](https://github.com/Institut-du-Numerique-Responsable/CO2_RAPL) | Empreinte carbone d'un serveur Linux via RAPL, sans instrumentation matérielle | 1 |
 | [myimpact](https://github.com/Institut-du-Numerique-Responsable/myimpact) | Calculatrice grand public d'impacts numériques individuels | 1 |
 | [simulateur-reparer-remplacer](https://github.com/gridboy/simulateur-reparer-remplacer) | Réparer ou remplacer ? Gain carbone et gain financier selon la durée de vie d'un équipement | 0 |
@@ -31,10 +34,10 @@ Compte ouvert en 2012, puis quatorze ans de contributions surtout privées. Depu
 | [MOOC-Numerique-Responsable](https://github.com/gridboy/MOOC-Numerique-Responsable) | MOOCs et supports de cours libres sur le numérique responsable | 4 |
 | [skull_3D](https://github.com/gridboy/skull_3D) | Rendu OpenGL d’un scanner CTHead : os, tissus, transparence, coupes et éclaté 3D | 0 |
 | [Wing_3D](https://github.com/gridboy/Wing_3D) | Modélisation 3D, maillages et transformations géométriques | 0 |
-| [awesome-green-software](https://github.com/Green-Software-Foundation/awesome-green-software) | Liste de référence du green software, Green Software Foundation | 691 |
+| [awesome-green-software](https://github.com/Green-Software-Foundation/awesome-green-software) | Liste de référence du green software, Green Software Foundation | 700 |
 
 <details>
-<summary><b>Les 24 dépôts INR auxquels je contribue</b></summary>
+<summary><b>Les 36 dépôts INR auxquels je contribue</b></summary>
 
 **Outils de mesure et d'audit**
 [myimpact](https://github.com/Institut-du-Numerique-Responsable/myimpact) ·
@@ -42,11 +45,16 @@ Compte ouvert en 2012, puis quatorze ans de contributions surtout privées. Depu
 [nr-analysis-cli](https://github.com/Institut-du-Numerique-Responsable/nr-analysis-cli) ·
 [bw_camera](https://github.com/Institut-du-Numerique-Responsable/bw_camera) ·
 [GPC-ONR](https://github.com/Institut-du-Numerique-Responsable/GPC-ONR) ·
-[dataviz-digital-cleanup](https://github.com/Institut-du-Numerique-Responsable/dataviz-digital-cleanup)
+[dataviz-digital-cleanup](https://github.com/Institut-du-Numerique-Responsable/dataviz-digital-cleanup) ·
+[eval_impact_ia](https://github.com/Institut-du-Numerique-Responsable/eval_impact_ia) ·
+[Energy-Languages](https://github.com/Institut-du-Numerique-Responsable/Energy-Languages) ·
+[perf-sentinel-simulation-lab](https://github.com/Institut-du-Numerique-Responsable/perf-sentinel-simulation-lab)
 
 **Skills IA et accessibilité**
 [green-claude](https://github.com/Institut-du-Numerique-Responsable/green-claude) ·
 [skill-nr](https://github.com/Institut-du-Numerique-Responsable/skill-nr) ·
+[green-codex](https://github.com/Institut-du-Numerique-Responsable/green-codex) ·
+[green-vibe](https://github.com/Institut-du-Numerique-Responsable/green-vibe) ·
 [claude_skill_accessibilite](https://github.com/Institut-du-Numerique-Responsable/claude_skill_accessibilite)
 
 **Référentiels, chartes et bonnes pratiques**
@@ -54,7 +62,10 @@ Compte ouvert en 2012, puis quatorze ans de contributions surtout privées. Depu
 [GR491](https://github.com/Institut-du-Numerique-Responsable/GR491) ·
 [charter-site](https://github.com/Institut-du-Numerique-Responsable/charter-site) ·
 [charte_benr](https://github.com/Institut-du-Numerique-Responsable/charte_benr) ·
-[benr](https://github.com/Institut-du-Numerique-Responsable/benr)
+[benr](https://github.com/Institut-du-Numerique-Responsable/benr) ·
+[clausier_nr_v2](https://github.com/Institut-du-Numerique-Responsable/clausier_nr_v2) ·
+[guide-maturite-parties-prenantes](https://github.com/Institut-du-Numerique-Responsable/guide-maturite-parties-prenantes) ·
+[wiki-nr](https://github.com/Institut-du-Numerique-Responsable/wiki-nr)
 
 **Sites, plateformes et pilotage**
 [academie-nr-site](https://github.com/Institut-du-Numerique-Responsable/academie-nr-site) ·
@@ -62,11 +73,12 @@ Compte ouvert en 2012, puis quatorze ans de contributions surtout privées. Depu
 [wenr-site](https://github.com/Institut-du-Numerique-Responsable/wenr-site) ·
 [wenr-tools](https://github.com/Institut-du-Numerique-Responsable/wenr-tools) ·
 [boite_a_outils](https://github.com/Institut-du-Numerique-Responsable/boite_a_outils) ·
-[site_membre](https://github.com/Institut-du-Numerique-Responsable/site_membre) ·
 [member](https://github.com/Institut-du-Numerique-Responsable/member) ·
 [Projets-arbo](https://github.com/Institut-du-Numerique-Responsable/Projets-arbo) ·
 [inr_pmo](https://github.com/Institut-du-Numerique-Responsable/inr_pmo) ·
 [.github](https://github.com/Institut-du-Numerique-Responsable/.github)
+
+Plus 5 dépôts privés de l'INR : site Digital Cleanup Day, numeville, logos, Matomo et hub des référentiels.
 
 Plus 7 dépôts sous [TCHADEAU](https://github.com/TCHADEAU) pour la mission SI d'un opérateur d'eau au Tchad : optimisation de tournées, comptabilité, GMAO, SIG, supervision, procédures Linux Mint.
 
