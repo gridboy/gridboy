@@ -12,7 +12,7 @@ Compte ouvert en 2012, puis quatorze ans de contributions surtout privées. Depu
 
 **Référentiels et conformité.** Je transforme RGESN, GR491, Opquast et RGAA en outils utilisables. [GPC-ONR](https://github.com/Institut-du-Numerique-Responsable/GPC-ONR) aide à prioriser les actions de numérique responsable ; [BP-AIR](https://github.com/Institut-du-Numerique-Responsable/BP-AIR) traduit ces principes en fiches pour les architectures informatiques ; les CLI et les générateurs rendent les référentiels plus faciles à appliquer dans les projets.
 
-**Mesure d'impact.** Je participe à [WeNR](https://github.com/Institut-du-Numerique-Responsable/wenr-site), [myimpact](https://github.com/Institut-du-Numerique-Responsable/myimpact), la [dataviz Digital Cleanup Day](https://github.com/Institut-du-Numerique-Responsable/dataviz-digital-cleanup), [CO2_RAPL](https://github.com/Institut-du-Numerique-Responsable/CO2_RAPL) et [nr-analysis-cli](https://github.com/Institut-du-Numerique-Responsable/nr-analysis-cli). Ces projets servent à mesurer les usages, l’énergie et les impacts, puis à transformer les résultats en pistes d’action.
+**Mesure d'impact.** Je participe à [WeNR](https://github.com/Institut-du-Numerique-Responsable/wenr-site), [myimpact](https://github.com/Institut-du-Numerique-Responsable/myimpact), la [dataviz Digital Cleanup Day](https://github.com/Institut-du-Numerique-Responsable/dataviz-digital-cleanup), [CO2_RAPL](https://github.com/Institut-du-Numerique-Responsable/CO2_RAPL) et [nr-analysis-cli](https://github.com/Institut-du-Numerique-Responsable/nr-analysis-cli). Ces projets servent à mesurer les usages, l’énergie et les impacts, puis à transformer les résultats en pistes d’action. Avec [simulateur-reparer-remplacer](https://github.com/gridboy/simulateur-reparer-remplacer), je chiffre en euros et en kgCO₂e le choix entre réparer et remplacer un écran, un ordinateur ou un smartphone.
 
 **IA sobre.** Avec [green-claude](https://github.com/Institut-du-Numerique-Responsable/green-claude), [green-codex](https://github.com/Institut-du-Numerique-Responsable/green-codex) et [skill-nr](https://github.com/Institut-du-Numerique-Responsable/skill-nr), je porte les règles d'écoconception et de responsabilité dans les assistants de code. Le travail couvre 11 assistants et 13 langues.
 
@@ -26,6 +26,7 @@ Compte ouvert en 2012, puis quatorze ans de contributions surtout privées. Depu
 | [nr-analysis-cli](https://github.com/Institut-du-Numerique-Responsable/nr-analysis-cli) | CLI d'audit RGESN : écoconception et accessibilité d'une page web | 1 |
 | [CO2_RAPL](https://github.com/Institut-du-Numerique-Responsable/CO2_RAPL) | Empreinte carbone d'un serveur Linux via RAPL, sans instrumentation matérielle | 1 |
 | [myimpact](https://github.com/Institut-du-Numerique-Responsable/myimpact) | Calculatrice grand public d'impacts numériques individuels | 1 |
+| [simulateur-reparer-remplacer](https://github.com/gridboy/simulateur-reparer-remplacer) | Réparer ou remplacer ? Gain carbone et gain financier selon la durée de vie d'un équipement | 0 |
 | [bw_camera](https://github.com/Institut-du-Numerique-Responsable/bw_camera) | Caméra virtuelle N&B V4L2 : moins de bande passante en visio | 0 |
 | [MOOC-Numerique-Responsable](https://github.com/gridboy/MOOC-Numerique-Responsable) | MOOCs et supports de cours libres sur le numérique responsable | 4 |
 | [skull_3D](https://github.com/gridboy/skull_3D) | Rendu OpenGL d’un scanner CTHead : os, tissus, transparence, coupes et éclaté 3D | 0 |
@@ -85,6 +86,8 @@ Plus 7 dépôts sous [TCHADEAU](https://github.com/TCHADEAU) pour la mission SI 
 ![Mesure énergétique](https://img.shields.io/badge/Mesure%20%C3%A9nerg%C3%A9tique-A9502A?style=flat-square)
 ![RAPL](https://img.shields.io/badge/RAPL-A9502A?style=flat-square)
 ![Low-tech](https://img.shields.io/badge/Low--tech-A9502A?style=flat-square)
+![Réparation](https://img.shields.io/badge/R%C3%A9paration-A9502A?style=flat-square)
+![Durée de vie](https://img.shields.io/badge/Dur%C3%A9e%20de%20vie-A9502A?style=flat-square)
 ![Communs numériques](https://img.shields.io/badge/Communs%20num%C3%A9riques-A9502A?style=flat-square)
 ![Accessibilité](https://img.shields.io/badge/Accessibilit%C3%A9-A9502A?style=flat-square)
 ![3D & vision](https://img.shields.io/badge/3D%20%26%20vision-A9502A?style=flat-square)
@@ -120,7 +123,7 @@ Plus 7 dépôts sous [TCHADEAU](https://github.com/TCHADEAU) pour la mission SI 
 
 **Robotique.** Capteurs, moteurs, boucles de contrôle, dans le prolongement du travail Kinect.
 
-**Low-tech.** Serveur hébergé sur un smartphone reconditionné, datacenter minimaliste et autonome en énergie, réemploi plutôt que rachat.
+**Low-tech.** Serveur hébergé sur un smartphone reconditionné, datacenter minimaliste et autonome en énergie, réemploi plutôt que rachat. Le [simulateur réparer ou remplacer](https://github.com/gridboy/simulateur-reparer-remplacer) chiffre ce réemploi : ce que coûte une réparation, ce qu'elle évite en fabrication, et le seuil où remplacer redevient préférable.
 
 **Communs numériques.** Licences libres, référentiels ouverts, outils réutilisables par d'autres organisations.
 
