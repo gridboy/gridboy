@@ -1,13 +1,15 @@
 ## Guillaume Gallon
 
-Numérique responsable, écoconception, sobriété IA. Institut du Numérique Responsable, France.
+**Je code depuis les années 80.** À l'époque, la sobriété n'avait rien d'une option : quelques kilo-octets de mémoire, un processeur lent, chaque octet et chaque cycle comptaient. Je remets cette discipline dans le logiciel d'aujourd'hui et dans les assistants IA qui l'écrivent désormais.
 
-Compte ouvert en 2012, puis quatorze ans de contributions surtout privées. Depuis 2026 je publie des communs numériques : audits RGESN, mesure RAPL, calculateurs d'impact, et les mêmes règles portées dans les assistants IA de code.
+Numérique responsable, écoconception, sobriété IA, avec l'Institut du Numérique Responsable. J'interviens en France, en Suisse, à Monaco et en Afrique. Depuis 2026 je publie des communs numériques : audits RGESN, mesure RAPL, calculateurs d'impact, et les règles d'écoconception portées dans Claude Code, Codex et Mistral Vibe.
+
+> **English.** Coding since the 1980s, when every byte counted. I bring that discipline back into modern software and into the AI assistants that now write it: open-source eco-design rules for Claude Code, Codex and Mistral Vibe, grounded in the French RGESN and the GR491 sustainable IT frameworks. Star a repo, open an issue, or follow along.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Guillaume%20Gallon-2E6B4C?style=flat-square&logo=linkedin&logoColor=white)](https://fr.linkedin.com/in/ggallon)
 [![Mail](https://img.shields.io/badge/Mail-guillaume.gallon%40gmail.com-A9502A?style=flat-square&logo=maildotru&logoColor=white)](mailto:guillaume.gallon@gmail.com)
 [![INR](https://img.shields.io/badge/Institut%20du%20Num%C3%A9rique%20Responsable-membre-2E6B4C?style=flat-square)](https://github.com/Institut-du-Numerique-Responsable)
-[![Followers](https://img.shields.io/github/followers/gridboy?style=flat-square&label=abonn%C3%A9s&color=6B7A72)](https://github.com/gridboy?tab=followers)
+[![Suivre](https://img.shields.io/github/followers/gridboy?style=flat-square&label=suivre%20%40gridboy&color=6B7A72&logo=github)](https://github.com/gridboy)
 
 ### IA de code sobre : Green Claude, Green Codex, Green Vibe
 
@@ -22,12 +24,30 @@ Les assistants de code écrivent une part croissante du logiciel. J'y intègre l
 
 Les trois partagent 30 règles de sobriété des tokens (NR-TOK) : chaque token lu ou généré mobilise du calcul. Toutes s'appuient sur le RGESN et le GR491, sous licences libres. Elles guident le modèle sans certifier la conformité RGESN, et aucune ne revendique un gain environnemental non mesuré.
 
-Installer Green Claude dans Claude Code :
+**Essayer en une minute**
 
-```
+```bash
+# Claude Code
 /plugin marketplace add Institut-du-Numerique-Responsable/green-claude
 /plugin install green-claude@green-claude
+
+# Codex
+git clone https://github.com/Institut-du-Numerique-Responsable/green-codex.git
+mkdir -p ~/.agents/skills && cp -R green-codex/green-codex ~/.agents/skills/green-codex
+
+# Mistral Vibe
+git clone https://github.com/Institut-du-Numerique-Responsable/green-vibe.git
+cd green-vibe && ./scripts/install.sh   # puis /reload-plugins dans Vibe
 ```
+
+### Faire avancer le numérique responsable
+
+Vous codez depuis longtemps ? Vos réflexes d'économie de mémoire, de requêtes et d'entrées-sorties valent de l'or pour les assistants de code. Transmettez-les.
+
+- **Testez** un des trois assistants sur votre prochain projet, puis dites ce qui marche et ce qui coince.
+- **Ajoutez une règle** pour votre langage, corrigez un exemple, proposez une traduction : ouvrez une issue ou une pull request.
+- **Mettez une étoile** aux dépôts : chaque étoile aide d'autres développeurs à les trouver.
+- **Suivez** [@gridboy](https://github.com/gridboy) et l'[Institut du Numérique Responsable](https://github.com/Institut-du-Numerique-Responsable) pour les nouvelles règles et versions.
 
 ### Trois chantiers
 
