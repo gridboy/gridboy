@@ -2,7 +2,9 @@
 
 **English** · [Français](README.fr.md)
 
-**I love to code.** Thoughtful, short, readable code that does exactly what it needs with few resources. Today I teach AI coding assistants to write that way: they produce a growing share of the world's software, so they should apply eco-design rules from the very first line.
+**I love to code.** I started very young on mainframes, moved on to x86, and I have kept writing code ever since. I believe in the line of code, and in a future where humanity uses computers wisely, and not the other way round. My references: Hans Jonas, Frank Herbert, and of course Isaac Asimov and Philip K. Dick.
+
+Today I teach AI coding assistants to write thoughtful, short, readable code that does exactly what it needs with few resources. They produce a growing share of the world's software, so they should apply eco-design rules from the very first line.
 
 Sustainable IT, eco-design and frugal AI with the [Institut du Numérique Responsable](https://institutnr.org) (French Institute for Sustainable IT). I work across France, Switzerland, Monaco and Africa, and I publish open-source digital commons: RGESN audits, RAPL energy measurement, impact calculators, and eco-design rules for Claude Code, Codex and Mistral Vibe.
 

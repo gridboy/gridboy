@@ -2,7 +2,9 @@
 
 [English](README.md) · **Français**
 
-**J'aime coder.** Le code bien pensé, court et lisible, qui fait juste ce qu'il faut avec peu de ressources. Aujourd'hui j'apprends aux assistants IA de code à écrire comme ça : ils produisent une part croissante du logiciel, autant qu'ils appliquent les règles d'écoconception dès la première ligne.
+**J'aime coder.** J'ai commencé tout jeune sur les gros systèmes, puis sur x86, et toujours par le code. Je crois en la ligne de code et en l'avenir d'une humanité qui utilise intelligemment l'outil informatique, et non l'inverse. Mes références : Hans Jonas, Frank Herbert, et bien sûr Isaac Asimov et Philip K. Dick.
+
+Aujourd'hui j'apprends aux assistants IA de code à écrire du code bien pensé, court et lisible, qui fait juste ce qu'il faut avec peu de ressources. Ils produisent une part croissante du logiciel : autant qu'ils appliquent les règles d'écoconception dès la première ligne.
 
 Numérique responsable, écoconception, sobriété IA, avec l'Institut du Numérique Responsable. J'interviens en France, en Suisse, à Monaco et en Afrique. Depuis 2026 je publie des communs numériques : audits RGESN, mesure RAPL, calculateurs d'impact, et les règles d'écoconception portées dans Claude Code, Codex et Mistral Vibe.
 
