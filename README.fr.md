@@ -8,7 +8,9 @@
 
 Aujourd'hui j'apprends aux assistants IA de code à écrire du code bien pensé, court et lisible, qui fait juste ce qu'il faut avec peu de ressources. Ils produisent une part croissante du logiciel : autant qu'ils appliquent les règles d'écoconception dès la première ligne.
 
-Numérique responsable, écoconception, sobriété IA, avec l'Institut du Numérique Responsable. J'interviens en France, en Suisse, à Monaco et en Afrique. Depuis 2026 je publie des communs numériques : audits RGESN, mesure RAPL, calculateurs d'impact, et les règles d'écoconception portées dans Claude Code, Codex et Mistral Vibe.
+Je travaille à l'[Institut du Numérique Responsable](https://institutnr.org), en France, en Suisse, à Monaco et en Afrique. J'y publie des communs numériques : audits RGESN, mesure RAPL, calculateurs d'impact, et les règles d'écoconception portées dans Claude Code, Codex et Mistral Vibe.
+
+Ce que j'aime le plus se passe loin de mon bureau : aider des services d'eau et d'électricité, dans des pays en développement, à démêler leur informatique, pour que l'eau coule au robinet, que le compteur dise vrai et que la facture arrive à la bonne porte. J'y vais pour écouter et apprendre autant que pour réparer. Les équipes sur place connaissent leur réseau mieux que n'importe quel consultant ; j'apporte du code, de la méthode et un regard neuf.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Guillaume%20Gallon-2E6B4C?style=flat-square&logo=linkedin&logoColor=white)](https://fr.linkedin.com/in/ggallon)
 [![Mail](https://img.shields.io/badge/Mail-guillaume.gallon%40gmail.com-A9502A?style=flat-square&logo=maildotru&logoColor=white)](mailto:guillaume.gallon@gmail.com)

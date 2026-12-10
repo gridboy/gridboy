@@ -8,7 +8,9 @@
 
 Today I teach AI coding assistants to write thoughtful, short, readable code that does exactly what it needs with few resources. They produce a growing share of the world's software, so they should apply eco-design rules from the very first line.
 
-Sustainable IT, eco-design and frugal AI with the [Institut du Numérique Responsable](https://institutnr.org) (French Institute for Sustainable IT). I work across France, Switzerland, Monaco and Africa, and I publish open-source digital commons: RGESN audits, RAPL energy measurement, impact calculators, and eco-design rules for Claude Code, Codex and Mistral Vibe.
+I work at the [Institut du Numérique Responsable](https://institutnr.org) (French Institute for Sustainable IT), across France, Switzerland, Monaco and Africa. I publish open-source digital commons there: RGESN audits, RAPL energy measurement, impact calculators, and eco-design rules for Claude Code, Codex and Mistral Vibe.
+
+What I love most happens far from my desk: helping water and electricity utilities in developing countries untangle their IT, so that the tap runs, the meter reads true and the bill reaches the right door. I go to listen and to learn as much as to fix. The people on site know their network better than any consultant; I bring code, method, and a second pair of eyes.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Guillaume%20Gallon-2E6B4C?style=flat-square&logo=linkedin&logoColor=white)](https://fr.linkedin.com/in/ggallon)
 [![Mail](https://img.shields.io/badge/Mail-guillaume.gallon%40gmail.com-A9502A?style=flat-square&logo=maildotru&logoColor=white)](mailto:guillaume.gallon@gmail.com)
