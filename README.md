@@ -8,13 +8,34 @@ Compte ouvert en 2012, puis quatorze ans de contributions surtout privées. Depu
 [![Mail](https://img.shields.io/badge/Mail-guillaume.gallon%40gmail.com-A9502A?style=flat-square&logo=maildotru&logoColor=white)](mailto:guillaume.gallon@gmail.com)
 [![INR](https://img.shields.io/badge/Institut%20du%20Num%C3%A9rique%20Responsable-membre-2E6B4C?style=flat-square)](https://github.com/Institut-du-Numerique-Responsable)
 [![Followers](https://img.shields.io/github/followers/gridboy?style=flat-square&label=abonn%C3%A9s&color=6B7A72)](https://github.com/gridboy?tab=followers)
+
+### IA de code sobre : Green Claude, Green Codex, Green Vibe
+
+Les assistants de code écrivent une part croissante du logiciel. J'y intègre les règles du numérique responsable : l'assistant les applique pendant qu'il écrit, au moment où un choix ne coûte encore rien à changer.
+
+| | [Green Claude](https://github.com/Institut-du-Numerique-Responsable/green-claude) | [Green Codex](https://github.com/Institut-du-Numerique-Responsable/green-codex) | [Green Vibe](https://github.com/Institut-du-Numerique-Responsable/green-vibe) |
+|---|---|---|---|
+| **Assistant** | Claude Code (plugin), Claude.ai, API Claude | Codex, ChatGPT | Mistral Vibe (Agent Plugins 1.0) |
+| **Règles** | 131 générales, 137 pour 24 langages et frameworks, 13 pratiques d'usage responsable | RGESN, GR491, Opquast et RGAA en un seul flux de travail, 29 langages et frameworks, 15 pratiques d'usage responsable | 312 fiches : 128 transverses (dont accessibilité), 129 pour 25 langages, 25 pratiques d'usage responsable |
+| **Vérification** | Audit local en Bash et AWK, hooks optionnels | Audit avec gravité, niveau de confiance et étapes de vérification | Audit déterministe et rapport pédagogique : une règle n'est « vérifiée » que si son contrôle a tourné |
+| **Pour démarrer** | [Site](https://institut-du-numerique-responsable.github.io/green-claude/) | [Site](https://institut-du-numerique-responsable.github.io/green-codex/) | [README](https://github.com/Institut-du-Numerique-Responsable/green-vibe#readme) |
+
+Les trois partagent 30 règles de sobriété des tokens (NR-TOK) : chaque token lu ou généré mobilise du calcul. Toutes s'appuient sur le RGESN et le GR491, sous licences libres. Elles guident le modèle sans certifier la conformité RGESN, et aucune ne revendique un gain environnemental non mesuré.
+
+Installer Green Claude dans Claude Code :
+
+```
+/plugin marketplace add Institut-du-Numerique-Responsable/green-claude
+/plugin install green-claude@green-claude
+```
+
 ### Trois chantiers
 
 **Référentiels et conformité.** Je transforme RGESN, GR491, Opquast et RGAA en outils utilisables. [GPC-ONR](https://github.com/Institut-du-Numerique-Responsable/GPC-ONR) aide à prioriser les actions de numérique responsable ; [BP-AIR](https://github.com/Institut-du-Numerique-Responsable/BP-AIR) traduit ces principes en fiches pour les architectures informatiques ; les CLI et les générateurs rendent les référentiels plus faciles à appliquer dans les projets.
 
 **Mesure d'impact.** Je participe à [WeNR](https://github.com/Institut-du-Numerique-Responsable/wenr-site), [myimpact](https://github.com/Institut-du-Numerique-Responsable/myimpact), la [dataviz Digital Cleanup Day](https://github.com/Institut-du-Numerique-Responsable/dataviz-digital-cleanup), [CO2_RAPL](https://github.com/Institut-du-Numerique-Responsable/CO2_RAPL), [nr-analysis-cli](https://github.com/Institut-du-Numerique-Responsable/nr-analysis-cli) et [eval_impact_ia](https://github.com/Institut-du-Numerique-Responsable/eval_impact_ia). Ces projets servent à mesurer les usages, l’énergie et les impacts, puis à transformer les résultats en pistes d’action. Avec [simulateur-reparer-remplacer](https://github.com/gridboy/simulateur-reparer-remplacer), je chiffre en euros et en kgCO₂e le choix entre réparer et remplacer un écran, un ordinateur ou un smartphone.
 
-**IA sobre.** Avec [green-claude](https://github.com/Institut-du-Numerique-Responsable/green-claude), [green-codex](https://github.com/Institut-du-Numerique-Responsable/green-codex), [green-vibe](https://github.com/Institut-du-Numerique-Responsable/green-vibe) et [skill-nr](https://github.com/Institut-du-Numerique-Responsable/skill-nr), je porte les règles d'écoconception et de responsabilité dans les assistants de code. Le travail couvre 11 assistants et 13 langues.
+**IA sobre.** Green Claude, Green Codex et Green Vibe (ci-dessus) portent ces règles dans Claude Code, Codex et Mistral Vibe. [skill-nr](https://github.com/Institut-du-Numerique-Responsable/skill-nr) les décline pour 11 assistants et 13 langues.
 
 ### Projets à ouvrir en premier
 
