@@ -2,7 +2,7 @@
 
 [English](README.md) · **Français**
 
-**J'aime coder.** J'ai commencé tout jeune sur les gros systèmes, puis sur x86, et toujours par le code. Je crois en la ligne de code et en l'avenir d'une humanité qui utilise intelligemment l'outil informatique, et non l'inverse. Mes références : Hans Jonas, Frank Herbert, et bien sûr Isaac Asimov et Philip K. Dick.
+**J'aime coder.** J'ai commencé tout jeune sur les gros systèmes, puis sur x86, et toujours par le code. Je crois en la ligne de code et en l'avenir d'une humanité qui utilise intelligemment l'outil informatique, et non l'inverse. Mes références : Hans Jonas, Frank Herbert, et bien sûr Isaac Asimov et Philip K. Dick. Celles et ceux qui ont façonné mon code : [Grace Hopper](https://fr.wikipedia.org/wiki/Grace_Hopper), [Margaret Hamilton](https://fr.wikipedia.org/wiki/Margaret_Hamilton_(scientifique)), [Niklaus Wirth](https://fr.wikipedia.org/wiki/Niklaus_Wirth) et son [plaidoyer pour le logiciel sobre](https://doi.org/10.1109/2.348001), [Marvin Minsky](https://fr.wikipedia.org/wiki/Marvin_Minsky), [Hans Moravec](https://fr.wikipedia.org/wiki/Hans_Moravec), [Geoffrey Hinton](https://fr.wikipedia.org/wiki/Geoffrey_Hinton), [Yoshua Bengio](https://fr.wikipedia.org/wiki/Yoshua_Bengio) et [Edward Snowden](https://fr.wikipedia.org/wiki/Edward_Snowden).
 
 Aujourd'hui j'apprends aux assistants IA de code à écrire du code bien pensé, court et lisible, qui fait juste ce qu'il faut avec peu de ressources. Ils produisent une part croissante du logiciel : autant qu'ils appliquent les règles d'écoconception dès la première ligne.
 

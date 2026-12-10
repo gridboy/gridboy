@@ -2,7 +2,7 @@
 
 **English** · [Français](README.fr.md)
 
-**I love to code.** I started very young on mainframes, moved on to x86, and I have kept writing code ever since. I believe in the line of code, and in a future where humanity uses computers wisely, and not the other way round. My references: Hans Jonas, Frank Herbert, and of course Isaac Asimov and Philip K. Dick.
+**I love to code.** I started very young on mainframes, moved on to x86, and I have kept writing code ever since. I believe in the line of code, and in a future where humanity uses computers wisely, and not the other way round. My references: Hans Jonas, Frank Herbert, and of course Isaac Asimov and Philip K. Dick. The people who shaped my code: [Grace Hopper](https://en.wikipedia.org/wiki/Grace_Hopper), [Margaret Hamilton](https://en.wikipedia.org/wiki/Margaret_Hamilton_(software_engineer)), [Niklaus Wirth](https://en.wikipedia.org/wiki/Niklaus_Wirth) and his [plea for lean software](https://doi.org/10.1109/2.348001), [Marvin Minsky](https://en.wikipedia.org/wiki/Marvin_Minsky), [Hans Moravec](https://en.wikipedia.org/wiki/Hans_Moravec), [Geoffrey Hinton](https://en.wikipedia.org/wiki/Geoffrey_Hinton), [Yoshua Bengio](https://en.wikipedia.org/wiki/Yoshua_Bengio) and [Edward Snowden](https://en.wikipedia.org/wiki/Edward_Snowden).
 
 Today I teach AI coding assistants to write thoughtful, short, readable code that does exactly what it needs with few resources. They produce a growing share of the world's software, so they should apply eco-design rules from the very first line.
 
