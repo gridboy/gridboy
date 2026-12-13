@@ -61,7 +61,7 @@ Your habits of saving memory, queries and I/O are worth gold to coding assistant
 
 **Impact measurement.** I contribute to [WeNR](https://github.com/Institut-du-Numerique-Responsable/wenr-site), [myimpact](https://github.com/Institut-du-Numerique-Responsable/myimpact), the [Digital Cleanup Day dataviz](https://github.com/Institut-du-Numerique-Responsable/dataviz-digital-cleanup), [CO2_RAPL](https://github.com/Institut-du-Numerique-Responsable/CO2_RAPL), [nr-analysis-cli](https://github.com/Institut-du-Numerique-Responsable/nr-analysis-cli) and [eval_impact_ia](https://github.com/Institut-du-Numerique-Responsable/eval_impact_ia). They measure usage, energy and impact, then turn the results into actions. With [simulateur-reparer-remplacer](https://github.com/gridboy/simulateur-reparer-remplacer), I put a price in euros and kgCO₂e on repairing versus replacing a screen, a computer or a smartphone.
 
-**Frugal AI.** Green Claude, Green Codex and Green Vibe (above) bring these rules into Claude Code, Codex and Mistral Vibe. [skill-nr](https://github.com/Institut-du-Numerique-Responsable/skill-nr) adapts them for 11 assistants in 13 languages. For the data layer itself, [green-sql](https://github.com/gridboy/green-sql) teaches any agent to write lean SQL and design sober schemas.
+**Frugal AI.** Green Claude, Green Codex and Green Vibe (above) bring these rules into Claude Code, Codex and Mistral Vibe. [green-skill](https://github.com/Institut-du-Numerique-Responsable/green-skill) adapts them for 11 assistants in 13 languages. For the data layer itself, [green-sql](https://github.com/gridboy/green-sql) teaches any agent to write lean SQL and design sober schemas.
 
 ### Projects to open first
 
@@ -70,7 +70,7 @@ Your habits of saving memory, queries and I/O are worth gold to coding assistant
 | [green-claude](https://github.com/Institut-du-Numerique-Responsable/green-claude) | Eco-design plugin for Claude Code: RGESN, GR491, Green Software Foundation |
 | [green-codex](https://github.com/Institut-du-Numerique-Responsable/green-codex) | Eco-design skill for OpenAI Codex |
 | [green-vibe](https://github.com/Institut-du-Numerique-Responsable/green-vibe) | Sustainable IT agent plugin for Mistral Vibe |
-| [skill-nr](https://github.com/Institut-du-Numerique-Responsable/skill-nr) | Eco-design rules for 11 AI coding assistants, 13 languages |
+| [green-skill](https://github.com/Institut-du-Numerique-Responsable/green-skill) | Eco-design rules for 11 AI coding assistants, 13 languages |
 | [green-sql](https://github.com/gridboy/green-sql) | Eco-design skill for the data layer: 128 sourced rules with quantified gains (CPU, I/O, storage) to audit SQL/PL/SQL and schemas — works on Vibe, Claude Code, Codex, Cursor |
 | [nr-analysis-cli](https://github.com/Institut-du-Numerique-Responsable/nr-analysis-cli) | RGESN audit CLI: eco-design and accessibility of a web page |
 | [eval_impact_ia](https://github.com/Institut-du-Numerique-Responsable/eval_impact_ia) | Environmental impact calculator for generative AI |
@@ -100,7 +100,7 @@ Your habits of saving memory, queries and I/O are worth gold to coding assistant
 
 **AI skills and accessibility**
 [green-claude](https://github.com/Institut-du-Numerique-Responsable/green-claude) ·
-[skill-nr](https://github.com/Institut-du-Numerique-Responsable/skill-nr) ·
+[green-skill](https://github.com/Institut-du-Numerique-Responsable/green-skill) ·
 [green-codex](https://github.com/Institut-du-Numerique-Responsable/green-codex) ·
 [green-vibe](https://github.com/Institut-du-Numerique-Responsable/green-vibe) ·
 [green-sql](https://github.com/gridboy/green-sql) ·
