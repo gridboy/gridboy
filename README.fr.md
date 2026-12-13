@@ -61,7 +61,7 @@ Vos réflexes d'économie de mémoire, de requêtes et d'entrées-sorties valent
 
 **Mesure d'impact.** Je participe à [WeNR](https://github.com/Institut-du-Numerique-Responsable/wenr-site), [myimpact](https://github.com/Institut-du-Numerique-Responsable/myimpact), la [dataviz Digital Cleanup Day](https://github.com/Institut-du-Numerique-Responsable/dataviz-digital-cleanup), [CO2_RAPL](https://github.com/Institut-du-Numerique-Responsable/CO2_RAPL), [nr-analysis-cli](https://github.com/Institut-du-Numerique-Responsable/nr-analysis-cli) et [eval_impact_ia](https://github.com/Institut-du-Numerique-Responsable/eval_impact_ia). Ces projets servent à mesurer les usages, l’énergie et les impacts, puis à transformer les résultats en pistes d’action. Avec [simulateur-reparer-remplacer](https://github.com/gridboy/simulateur-reparer-remplacer), je chiffre en euros et en kgCO₂e le choix entre réparer et remplacer un écran, un ordinateur ou un smartphone.
 
-**IA sobre.** Green Claude, Green Codex et Green Vibe (ci-dessus) portent ces règles dans Claude Code, Codex et Mistral Vibe. [skill-nr](https://github.com/Institut-du-Numerique-Responsable/skill-nr) les décline pour 11 assistants et 13 langues. Pour la couche données elle-même, [green-sql](https://github.com/gridboy/green-sql) apprend à tout agent à écrire du SQL sobre et à concevoir des schémas frugaux.
+**IA sobre.** Green Claude, Green Codex et Green Vibe (ci-dessus) portent ces règles dans Claude Code, Codex et Mistral Vibe. [green-skill](https://github.com/Institut-du-Numerique-Responsable/green-skill) les décline pour 11 assistants et 13 langues. Pour la couche données elle-même, [green-sql](https://github.com/gridboy/green-sql) apprend à tout agent à écrire du SQL sobre et à concevoir des schémas frugaux.
 
 ### Projets à ouvrir en premier
 
@@ -70,7 +70,7 @@ Vos réflexes d'économie de mémoire, de requêtes et d'entrées-sorties valent
 | [green-claude](https://github.com/Institut-du-Numerique-Responsable/green-claude) | Skill éco-responsable pour Claude Code : audit RGESN, GR491, Green Software Foundation |
 | [green-codex](https://github.com/Institut-du-Numerique-Responsable/green-codex) | Skill pour appliquer les règles de numérique responsable dans Codex |
 | [green-vibe](https://github.com/Institut-du-Numerique-Responsable/green-vibe) | Plugins d'agent numérique responsable pour Mistral Vibe |
-| [skill-nr](https://github.com/Institut-du-Numerique-Responsable/skill-nr) | Règles d'écoconception pour 11 assistants IA de code, 13 langues |
+| [green-skill](https://github.com/Institut-du-Numerique-Responsable/green-skill) | Règles d'écoconception pour 11 assistants IA de code, 13 langues |
 | [green-sql](https://github.com/gridboy/green-sql) | Skill d'écoconception pour la couche données : 128 règles sourcées avec gain chiffré (CPU, I/O, stockage) pour auditer SQL/PL/SQL et schémas — Vibe, Claude Code, Codex, Cursor |
 | [nr-analysis-cli](https://github.com/Institut-du-Numerique-Responsable/nr-analysis-cli) | CLI d'audit RGESN : écoconception et accessibilité d'une page web |
 | [eval_impact_ia](https://github.com/Institut-du-Numerique-Responsable/eval_impact_ia) | Calculateur d'impact environnemental de l'IA générative |
@@ -100,7 +100,7 @@ Vos réflexes d'économie de mémoire, de requêtes et d'entrées-sorties valent
 
 **Skills IA et accessibilité**
 [green-claude](https://github.com/Institut-du-Numerique-Responsable/green-claude) ·
-[skill-nr](https://github.com/Institut-du-Numerique-Responsable/skill-nr) ·
+[green-skill](https://github.com/Institut-du-Numerique-Responsable/green-skill) ·
 [green-codex](https://github.com/Institut-du-Numerique-Responsable/green-codex) ·
 [green-vibe](https://github.com/Institut-du-Numerique-Responsable/green-vibe) ·
 [green-sql](https://github.com/gridboy/green-sql) ·
