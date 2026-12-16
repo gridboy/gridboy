@@ -78,6 +78,7 @@ Your habits of saving memory, queries and I/O are worth gold to coding assistant
 | [CO2_RAPL](https://github.com/Institut-du-Numerique-Responsable/CO2_RAPL) | Carbon footprint of a Linux server through RAPL, no hardware probe needed |
 | [myimpact](https://github.com/Institut-du-Numerique-Responsable/myimpact) | Personal digital impact calculator for the general public |
 | [simulateur-reparer-remplacer](https://github.com/gridboy/simulateur-reparer-remplacer) | Repair or replace? Carbon and money saved depending on device lifetime |
+| [libroubli](https://github.com/gridboy/libroubli) | Get your personal data erased from nearly 500 data brokers: GDPR, CCPA or voluntary letters sent from your own mailbox, with deadlines and follow-ups |
 | [bw_camera](https://github.com/Institut-du-Numerique-Responsable/bw_camera) | Black-and-white V4L2 virtual camera: less bandwidth in video calls |
 | [MOOC-Numerique-Responsable](https://github.com/gridboy/MOOC-Numerique-Responsable) | Free MOOCs and course material on sustainable IT |
 | [skull_3D](https://github.com/gridboy/skull_3D) | OpenGL rendering of a CTHead scan: bone, tissue, transparency, slices, exploded view |
@@ -151,6 +152,7 @@ Plus 7 repositories under [TCHADEAU](https://github.com/TCHADEAU) for the IT mis
 ![Repair](https://img.shields.io/badge/Repair-A9502A?style=flat-square)
 ![Device lifetime](https://img.shields.io/badge/Device%20lifetime-A9502A?style=flat-square)
 ![Digital commons](https://img.shields.io/badge/Digital%20commons-A9502A?style=flat-square)
+![Privacy](https://img.shields.io/badge/Privacy-A9502A?style=flat-square)
 ![Accessibility](https://img.shields.io/badge/Accessibility-A9502A?style=flat-square)
 ![Computer vision](https://img.shields.io/badge/Computer%20vision-A9502A?style=flat-square)
 ![3D rendering](https://img.shields.io/badge/3D%20rendering-A9502A?style=flat-square)
@@ -186,6 +188,6 @@ Plus 7 repositories under [TCHADEAU](https://github.com/TCHADEAU) for the IT mis
 
 **Low-tech.** A server hosted on a refurbished smartphone, a minimal energy-autonomous datacenter, reuse before rebuy. The [repair-or-replace simulator](https://github.com/gridboy/simulateur-reparer-remplacer) puts numbers on reuse: what a repair costs, what manufacturing it avoids, and the point where replacing wins again.
 
-**Digital commons.** Open licences, open frameworks, tools other organisations can reuse.
+**Digital commons.** Open licences, open frameworks, tools other organisations can reuse. [Libroubli](https://github.com/gridboy/libroubli) applies this to privacy: an open registry of data brokers and a tool that drafts your GDPR and CCPA erasure requests, under the EU's own licence, the EUPL.
 
 <!-- profil -->

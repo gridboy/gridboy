@@ -78,6 +78,7 @@ Vos réflexes d'économie de mémoire, de requêtes et d'entrées-sorties valent
 | [CO2_RAPL](https://github.com/Institut-du-Numerique-Responsable/CO2_RAPL) | Empreinte carbone d'un serveur Linux via RAPL, sans instrumentation matérielle |
 | [myimpact](https://github.com/Institut-du-Numerique-Responsable/myimpact) | Calculatrice grand public d'impacts numériques individuels |
 | [simulateur-reparer-remplacer](https://github.com/gridboy/simulateur-reparer-remplacer) | Réparer ou remplacer ? Gain carbone et gain financier selon la durée de vie d'un équipement |
+| [libroubli](https://github.com/gridboy/libroubli) | Faites effacer vos données personnelles chez près de 500 courtiers en données : lettres RGPD, CCPA ou volontaires envoyées depuis votre messagerie, avec suivi des délais et relances |
 | [bw_camera](https://github.com/Institut-du-Numerique-Responsable/bw_camera) | Caméra virtuelle N&B V4L2 : moins de bande passante en visio |
 | [MOOC-Numerique-Responsable](https://github.com/gridboy/MOOC-Numerique-Responsable) | MOOCs et supports de cours libres sur le numérique responsable |
 | [skull_3D](https://github.com/gridboy/skull_3D) | Rendu OpenGL d’un scanner CTHead : os, tissus, transparence, coupes et éclaté 3D |
@@ -150,6 +151,7 @@ Plus 7 dépôts sous [TCHADEAU](https://github.com/TCHADEAU) pour la mission SI 
 ![Réparation](https://img.shields.io/badge/R%C3%A9paration-A9502A?style=flat-square)
 ![Durée de vie](https://img.shields.io/badge/Dur%C3%A9e%20de%20vie-A9502A?style=flat-square)
 ![Communs numériques](https://img.shields.io/badge/Communs%20num%C3%A9riques-A9502A?style=flat-square)
+![Vie privée](https://img.shields.io/badge/Vie%20priv%C3%A9e-A9502A?style=flat-square)
 ![Accessibilité](https://img.shields.io/badge/Accessibilit%C3%A9-A9502A?style=flat-square)
 ![3D & vision](https://img.shields.io/badge/3D%20%26%20vision-A9502A?style=flat-square)
 ![Vision par ordinateur](https://img.shields.io/badge/Vision%20par%20ordinateur-A9502A?style=flat-square)
@@ -186,6 +188,6 @@ Plus 7 dépôts sous [TCHADEAU](https://github.com/TCHADEAU) pour la mission SI 
 
 **Low-tech.** Serveur hébergé sur un smartphone reconditionné, datacenter minimaliste et autonome en énergie, réemploi plutôt que rachat. Le [simulateur réparer ou remplacer](https://github.com/gridboy/simulateur-reparer-remplacer) chiffre ce réemploi : ce que coûte une réparation, ce qu'elle évite en fabrication, et le seuil où remplacer redevient préférable.
 
-**Communs numériques.** Licences libres, référentiels ouverts, outils réutilisables par d'autres organisations.
+**Communs numériques.** Licences libres, référentiels ouverts, outils réutilisables par d'autres organisations. [Libroubli](https://github.com/gridboy/libroubli) applique cette idée à la vie privée : un registre ouvert des courtiers en données et un outil qui rédige vos demandes d'effacement RGPD et CCPA, sous la licence de l'Union européenne, l'EUPL.
 
 <!-- profil -->
